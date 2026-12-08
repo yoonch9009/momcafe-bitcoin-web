@@ -2,7 +2,7 @@
   "schemaVersion": 4,
   "timezone": "Asia/Seoul",
   "weekStart": "MON",
-  "updatedAt": "2026-12-07T22:08:51.800016+09:00",
+  "updatedAt": "2026-12-08T23:15:03.031875+09:00",
   "series": [
     {
       "week": "2016-03-07",
@@ -9537,23 +9537,23 @@
       "realizedVolatility": 20.76624427596082,
       "rangePct": 50.53691854040095,
       "priceObservations": 7,
-      "nextWeekClose": 46771.4,
-      "nextWeekReturn": 0.008210515469651014,
+      "nextWeekClose": 47607.14,
+      "nextWeekReturn": 0.0262258380000564,
       "periodStatus": "complete"
     },
     {
       "week": "2026-12-07",
-      "postCount": 2,
-      "btcMean": 46771.4,
-      "btcClose": 46771.4,
+      "postCount": 3,
+      "btcMean": 47503.104999999996,
+      "btcClose": 47607.14,
       "btcOpen": 46390.51,
       "btcHigh": 48736.65,
       "btcLow": 45828.59,
-      "btcVolume": 14902.63220413,
-      "btcExchangeClose": 46771.4,
-      "realizedVolatility": 0.8176992556111244,
+      "btcVolume": 40013.203698419995,
+      "btcExchangeClose": 47607.14,
+      "realizedVolatility": 2.1949182681334145,
       "rangePct": 6.345514884922276,
-      "priceObservations": 1,
+      "priceObservations": 2,
       "nextWeekClose": null,
       "nextWeekReturn": null,
       "periodStatus": "in_progress"
@@ -9563,8 +9563,8 @@
     "latestWeek": {
       "week": "2026-12-07",
       "periodStatus": "in_progress",
-      "posts": 2,
-      "btcClose": 46771.4,
+      "posts": 3,
+      "btcClose": 47607.14,
       "nextWeekReturn": null
     }
   },
@@ -9573,7 +9573,7 @@
     "price": {
       "status": "ok",
       "source": "Coinbase Exchange BTC-USD",
-      "observedThrough": "2026-12-07",
+      "observedThrough": "2026-12-08",
       "requestedDays": 29,
       "refreshFrom": "2026-11-30",
       "enrichment": "incremental",
@@ -9606,7 +9606,7 @@
       },
       "transform": "weekly diff(log1p(posts)) and log(close_t/close_t-1)",
       "adfPValues": {
-        "attentionChange": 2.3704900625688425e-30,
+        "attentionChange": 2.3766075125862288e-30,
         "btcReturn": 0.0
       },
       "multipleTesting": "Benjamini-Hochberg FDR across both directions and lags",
@@ -9614,58 +9614,58 @@
         {
           "direction": "attention_to_return",
           "lag": 1,
-          "fStatistic": 0.014806852856022429,
-          "pValue": 0.9031936365529859,
-          "qValue": 0.9031936365529859
+          "fStatistic": 0.009621302999565675,
+          "pValue": 0.9218975117518194,
+          "qValue": 0.9218975117518194
         },
         {
           "direction": "attention_to_return",
           "lag": 2,
-          "fStatistic": 0.1791016816451716,
-          "pValue": 0.8360692744756258,
-          "qValue": 0.9031936365529859
+          "fStatistic": 0.17595616384803095,
+          "pValue": 0.8387015960450024,
+          "qValue": 0.9218975117518194
         },
         {
           "direction": "attention_to_return",
           "lag": 3,
-          "fStatistic": 0.3542732547440029,
-          "pValue": 0.7860710251839058,
-          "qValue": 0.9031936365529859
+          "fStatistic": 0.35177219855680625,
+          "pValue": 0.7878832112289549,
+          "qValue": 0.9218975117518194
         },
         {
           "direction": "attention_to_return",
           "lag": 4,
-          "fStatistic": 0.3163721479101789,
-          "pValue": 0.8670610642835784,
-          "qValue": 0.9031936365529859
+          "fStatistic": 0.31339836844868857,
+          "pValue": 0.8690559392892121,
+          "qValue": 0.9218975117518194
         },
         {
           "direction": "return_to_attention",
           "lag": 1,
-          "fStatistic": 0.8452492078763426,
-          "pValue": 0.3582977626797965,
-          "qValue": 0.716595525359593
+          "fStatistic": 0.7588386477472623,
+          "pValue": 0.38406750198732004,
+          "qValue": 0.7681350039746401
         },
         {
           "direction": "return_to_attention",
           "lag": 2,
-          "fStatistic": 1.9878500393906533,
-          "pValue": 0.13796555535702104,
-          "qValue": 0.5170516026331079
+          "fStatistic": 1.9388669545913648,
+          "pValue": 0.14484184088335686,
+          "qValue": 0.5453069348367389
         },
         {
           "direction": "return_to_attention",
           "lag": 3,
-          "fStatistic": 1.5769819812346386,
-          "pValue": 0.19389435098741548,
-          "qValue": 0.5170516026331079
+          "fStatistic": 1.5346487452383957,
+          "pValue": 0.20449010056377706,
+          "qValue": 0.5453069348367389
         },
         {
           "direction": "return_to_attention",
           "lag": 4,
-          "fStatistic": 1.853894881216824,
-          "pValue": 0.1171524402396218,
-          "qValue": 0.5170516026331079
+          "fStatistic": 1.8009094009412832,
+          "pValue": 0.12718579818738715,
+          "qValue": 0.5453069348367389
         }
       ],
       "note": "Granger precedence is not proof of economic causality."
